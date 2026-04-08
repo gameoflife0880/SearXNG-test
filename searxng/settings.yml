@@ -1,0 +1,14 @@
+use_default_settings: true
+
+search:
+  formats:
+    - html
+    - json
+
+server:
+  limiter: false
+  image_proxy: true
+  method: "GET"
+
+valkey:
+  url: redis://valkey:6379/0
